@@ -22,3 +22,6 @@ test: $(TEST_SOURCE) $(COMMON_SRCS)
 
 cas: $(EXEC_SOURCE) $(COMMON_SRCS)
 	$(CC) -o $@ $^ $(CFLAGS)
+check: test
+	./test
+.PHONY: all check
