@@ -12,4 +12,4 @@ Dec 2026 legacy pass (Claude Sonnet). Stacked PRs: (1) infix to postfix #1, (2) 
 38 tests pass; fuzz run (300000 random strings over the grammar's alphabet) under ASan/UBSan is clean.
 
 ## Not verified
-CI file never ran on GitHub. No arbitrary-precision/locale concerns were examined: numbers are kept as text.
+No arbitrary-precision/locale concerns were examined: numbers are kept as text.
